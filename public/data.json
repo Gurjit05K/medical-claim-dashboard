@@ -1,0 +1,98 @@
+{
+  "claim_summary": {
+    "claim_id": "CLM-2024-789456",
+    "type": "Hospitalization",
+    "status": "pending_review",
+    "claimed_amount": 12500.00,
+    "discrepancy_reason": "Items missing itemization"
+  },
+  "patient_info": {
+    "name": "John Michael Smith",
+    "dob": "1985-03-15",
+    "policy_number": "PDL-987654321",
+    "phone": "+1-555-0123",
+    "address": "123 Main Street, Boston, MA 02101"
+  },
+  "bills": [
+    {
+      "invoice_number": "INV-2025-001",
+      "date": "2025-01-15",
+      "total_amount": 450.00,
+      "page_number": 1,
+      "items": [
+        {
+          "name": "Consultation",
+          "category": "Professional Fees",
+          "amount": 150.00,
+          "is_nme": false,
+          "deduction_reason": null
+        },
+        {
+          "name": "Chest X-Ray",
+          "category": "Radiology",
+          "amount": 200.00,
+          "is_nme": false,
+          "deduction_reason": null
+        },
+        {
+          "name": "Prescription - Amoxicillin",
+          "category": "Pharmacy",
+          "amount": 100.00,
+          "is_nme": true,
+          "deduction_reason": "Non-formulary medication"
+        }
+      ]
+    },
+    {
+      "invoice_number": "INV-2025-002",
+      "date": "2025-01-20",
+      "total_amount": 350.00,
+      "page_number": 2,
+      "items": [
+        {
+          "name": "Follow-up Consultation",
+          "category": "Professional Fees",
+          "amount": 150.00,
+          "is_nme": false,
+          "deduction_reason": null
+        },
+        {
+          "name": "Blood Tests",
+          "category": "Laboratory",
+          "amount": 200.00,
+          "is_nme": false,
+          "deduction_reason": null
+        }
+      ]
+    }
+  ],
+  "audit_issues": [
+    {
+      "category": "Medical Necessity",
+      "issue": "Follow-up visit may not be medically necessary",
+      "details": "Patient recovered without complications"
+    },
+    {
+      "category": "Policy Violation",
+      "issue": "Non-formulary medication without prior authorization",
+      "details": "Amoxicillin brand name not covered"
+    }
+  ],
+  "document_segments": [
+    {
+      "type": "Claim Form",
+      "start_page": 1,
+      "end_page": 1
+    },
+    {
+      "type": "Medical Records",
+      "start_page": 2,
+      "end_page": 3
+    },
+    {
+      "type": "Prescription",
+      "start_page": 4,
+      "end_page": 4
+    }
+  ]
+}
